@@ -33,7 +33,7 @@ APIClient client = new APIClient("YourApplicationID", "YourAPIKey");
 APIClient client = new ApacheAPIClientBuilder("YourApplicationID", "YourAPIKey").build();
 ```
 
-The initialization is now done with a builder, one which you can change the default values.
+The initialization is now done with a builder, on which you can change the default values.
 
 #### Removed setters in `APIClient`
 
@@ -47,7 +47,7 @@ To standardize methods signatures, to add type safety and to uses java 1.8 featu
 
 #### `Index` class
 - All methods returning `JSONObject` now returns real types
-- All methods on `UseKey` are now just named `Key` (eg: `listUserKeys` => `listKeys`)
+- All methods on `UserKey` are now just named `Key` (eg: `listUserKeys` => `listKeys`)
 - `searchDisjunctiveFaceting` was removed
 - `addObject(obj, objectId)` has its parameters swapped `index.addObject(objectId, obj)`
 - `waitTask` was moved to the `Task` class
