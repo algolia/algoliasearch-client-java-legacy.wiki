@@ -94,3 +94,6 @@ To standardize methods signatures, to add type safety and to uses java 1.8 featu
 Yes. If you are using the v1 of our Java client and do not want to upgrade then you can stick to v1.
 
 We have a [v1 branch](https://github.com/algolia/algoliasearch-client-java/tree/v1) where we will publish critical updates. They will then be pushed to maven central.
+
+**Warning**
+New features of the v2 (async, type safety, etc.) won't be back-ported to the v1.
